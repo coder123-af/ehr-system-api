@@ -1,16 +1,64 @@
-# React + Vite
+CareVault – EHR System-
+CareVault is an Electronic Health Record (EHR) system that I built to manage patient and medical information in one place.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The main idea behind this project was to create a simple healthcare application where patient records, medical history, reports and health information can be managed through a single interface.
 
-Currently, two official plugins are available:
+Features-
+1)User login and registration
+2)Patient management
+3)Add, search and update patient records
+4)Patient summary
+5)Medical history and timeline
+6)BMI history
+7)Health trends
+8)Upload medical reports
+9)View patient records
+10)Account settings
+11)Login history
+12)Hospital-related management features
+13)Tech Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Frontend-
+React.js
+Vite
+JavaScript
+HTML
+CSS
 
-## React Compiler
+Backend-
+Java
+Spring Boot
+REST APIs
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Database-
+SQLite
 
-## Expanding the ESLint configuration
+Project Structure
+CareVault-EHR/
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── vite.config.js
+│
+└── backend/
+    ├── src/
+    └── pom.xml
+    
+Why I Built This-
+I wanted to build something more practical than a basic CRUD project and work on a system where different parts of an application interact with each other.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+While working on CareVault, I got experience with React, REST APIs, Spring Boot, database handling and connecting the frontend with the backend.
+
+Future Improvements-
+1)Better role-based access
+2)More security features
+3)More health analytics
+4)AI-based features for healthcare data
+5)Better report management
+6)Deployment and cloud integration
+
+Author-
+Alisha Fatima
+Computer Science & Engineering (AI & ML)
